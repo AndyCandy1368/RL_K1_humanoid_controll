@@ -1,3 +1,25 @@
+# RL K1 Humanoid Control
+
+PPO · Kimodo Motion Prior · Smoothstep Action Blending
+
+## Full Course Demonstration
+
+[![Full Course Demo](assets/demo_preview.jpg)](assets/full_course_demo.mp4)
+
+[Watch Full Course Video](assets/full_course_demo.mp4)
+
+| Performance | Official Baseline | Ours |
+|---|---:|---:|
+| Course Completion | 62.5% | **95.0%** |
+| High Hurdle Success | 0% | **80.0%** |
+| Average Lap Time | 120.10s | **80.86s** |
+| Average Wall Hits | 4.80 | **0.65** |
+
+Official Baseline: 16 trials with respawn.  
+Ours: 20 trials with DNF on falling.
+
+---
+
 # 경량 제출본 설치 안내
 
 이 ZIP은 최종 프로젝트 소스, 실행 스크립트, 학습 체크포인트, 기준 모션과 평가 기록을 담은 **공식 저장소 기반 오버레이**입니다. 원본과 동일한 일부 파일 및 최종 실행에 사용하지 않은 역사적 모션 데이터는 제외했습니다. ZIP만 풀어서는 완전한 환경이 구성되지 않습니다.
