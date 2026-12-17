@@ -1,0 +1,30 @@
+{
+  "final": {
+    "folder": "mission/logs/eval20_v11_n5_2000_20261217_124504",
+    "runs": 20,
+    "laps": 19,
+    "lap_pct": 95.0,
+    "bonuses": 16,
+    "bonus_pct": 80.0,
+    "mean_lap_s": 80.86421052631579,
+    "std_lap_s": 5.52512949673387,
+    "mean_wall_hits": 0.65,
+    "mean_respawns": 0.0,
+    "low_passes": 20,
+    "missing_logs": 0
+  },
+  "direct": {
+    "folder": "mission/logs/ablation20_20261217_131022/direct",
+    "runs": 20,
+    "laps": 12,
+    "lap_pct": 60.0,
+    "bonuses": 8,
+    "bonus_pct": 40.0,
+    "mean_lap_s": 81.785,
+    "std_lap_s": 4.440541445965044,
+    "mean_wall_hits": 1.4,
+    "mean_respawns": 0.0,
+    "low_passes": 19,
+    "missing_logs": 0
+  }
+}

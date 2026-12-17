@@ -1,0 +1,1 @@
+Official Baseline is the published 16-run reference in the course GitHub README; no local raw logs are expected for it.

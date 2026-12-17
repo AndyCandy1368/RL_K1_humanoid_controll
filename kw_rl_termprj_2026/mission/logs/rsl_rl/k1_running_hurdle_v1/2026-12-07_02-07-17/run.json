@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_flat_running_v2/2026-12-07_01-53-17/model_650.pt",
+  "num_envs": 1024,
+  "iterations": 1500,
+  "seed": 7,
+  "lr": 0.0001,
+  "speed": 2.0,
+  "height": null,
+  "out": "logs/rsl_rl/k1_running_hurdle_v1",
+  "weights": {
+    "pass_event": 8.0,
+    "clean_event": 3.0,
+    "clearance": 1.5,
+    "collision": -8.0
+  }
+}

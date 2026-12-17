@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_v2/2026-12-14_18-05-38/model_2999.pt",
+  "num_envs": 1024,
+  "iterations": 3000,
+  "seed": 7,
+  "lr": 1e-05,
+  "speed": 2.0,
+  "height": 0.143,
+  "out": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_n5_natural",
+  "weights": {
+    "pass_event": 8.0,
+    "clean_event": 3.0,
+    "clearance": 1.5,
+    "collision": -8.0
+  }
+}

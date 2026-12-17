@@ -1,0 +1,486 @@
+/home/min/kw_rl_termprj_2026/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[BALANCED WALK] flat=0.8 rough=0.5 stairs=0.4 zigzag=0.5 soccer=0.6
+Terrain generation took 0.0110 seconds.
+/home/min/kw_rl_termprj_2026/.venv/lib/python3.11/site-packages/mjlab/scene/scene.py:68: UserWarning: Entity 'robot' has 2 keyframes; only the first one will be used.
+  self._add_entities()
+Warp 1.12.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5070 Ti Laptop GPU" (11 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/min/.cache/warp/1.12.0
+Warp DeprecationWarning: The symbol `warp.context.runtime` will soon be removed from the public API. It can still be accessed from `warp._src.context.runtime` but might be changed or removed without notice.
+Module mujoco_warp._src.smooth 12773d5 load on device 'cuda:0' took 2.04 ms  (cached)
+Module mujoco_warp._src.collision_driver 4d8b905 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _nxn_broadphase__locals__kernel_551438e6 551438e load on device 'cuda:0' took 0.26 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_3ef60c15 3ef60c1 load on device 'cuda:0' took 1.18 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_4f7aad15 4f7aad1 load on device 'cuda:0' took 0.97 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_805aa3fe 805aa3f load on device 'cuda:0' took 1.07 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_8ceb3dd1 8ceb3dd load on device 'cuda:0' took 1.35 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_cadd76e2 cadd76e load on device 'cuda:0' took 1.16 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_3f898e43 3f898e4 load on device 'cuda:0' took 1.24 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_3ac06f76 3ac06f7 load on device 'cuda:0' took 1.72 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_ae6ef30b ae6ef30 load on device 'cuda:0' took 0.92 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_67e250a9 67e250a load on device 'cuda:0' took 1.13 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_904613da 904613d load on device 'cuda:0' took 1.34 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_44d4762a 44d4762 load on device 'cuda:0' took 1.61 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7cd06ec d7cd06e load on device 'cuda:0' took 1.13 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_97e2001d 97e2001 load on device 'cuda:0' took 1.55 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_fe77ffa1 fe77ffa load on device 'cuda:0' took 0.56 ms  (cached)
+Module mujoco_warp._src.constraint abf7b17 load on device 'cuda:0' took 1.51 ms  (cached)
+Module mujoco_warp._src.sensor a122b42 load on device 'cuda:0' took 2.06 ms  (cached)
+Module _actuator_velocity__locals__actuator_velocity_912d2485 3577bae load on device 'cuda:0' took 0.29 ms  (cached)
+Module mujoco_warp._src.passive f6d4bb4 load on device 'cuda:0' took 0.56 ms  (cached)
+Module mujoco_warp._src.forward 6f039ed load on device 'cuda:0' took 0.93 ms  (cached)
+Module mujoco_warp._src.support 343d1ae load on device 'cuda:0' took 0.27 ms  (cached)
+Module mujoco_warp._src.solver f11a68d load on device 'cuda:0' took 1.42 ms  (cached)
+Module solve_init_jaref__locals__kernel_e167d4c9 e167d4c load on device 'cuda:0' took 0.27 ms  (cached)
+Module mul_m_sparse__locals___mul_m_sparse_3795f265 3795f26 load on device 'cuda:0' took 0.29 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_6726cad8 6726cad load on device 'cuda:0' took 0.28 ms  (cached)
+Module update_gradient_JTDAJ_sparse_tiled__locals__kernel_fff8e803 a579746 load on device 'cuda:0' took 19.54 ms  (cached)
+Module update_gradient_cholesky_blocked__locals__kernel_bb004999 fbd28cb load on device 'cuda:0' took 105.48 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_b9e40014 b9e4001 load on device 'cuda:0' took 0.32 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_00cb1ae5 00cb1ae load on device 'cuda:0' took 0.29 ms  (cached)
+Module _contact_sort__locals__contact_sort_c2bd81ce 47863e6 load on device 'cuda:0' took 0.28 ms  (cached)
+Module mujoco_warp._src.derivative ed5cf13 load on device 'cuda:0' took 0.46 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_f86f0829 f86f082 load on device 'cuda:0' took 0.27 ms  (cached)
+Module reset_data__locals__reset_qM_1511185b 1511185 load on device 'cuda:0' took 0.23 ms  (cached)
+Module reset_data__locals__reset_mocap_11135362 1113536 load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_contact_76c1c25e 76c1c25 load on device 'cuda:0' took 0.23 ms  (cached)
+Module reset_data__locals__reset_nworld_d108b6ac d108b6a load on device 'cuda:0' took 0.35 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 1      |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++--------+----------------------------+
+| Index  | Name                       |
++--------+----------------------------+
+|   0    | reset_base                 |
+|   1    | reset_robot_joints         |
+|   2    | reset_ball                 |
++--------+----------------------------+
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-----------+---------------------------+
+|   Index   | Name                      |
++-----------+---------------------------+
+|     0     | foot_friction             |
+|     1     | encoder_bias              |
+|     2     | base_com                  |
++-----------+---------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | body_ipos           |
+|   2   | body_subtreemass    |
+|   3   | dof_invweight0      |
+|   4   | body_invweight0     |
+|   5   | tendon_length0      |
+|   6   | tendon_invweight0   |
++-------+---------------------+
+
+[INFO] <CommandManager> contains 1 active terms.
++---------------------------------------------+
+|             Active Command Terms            |
++-------+---------------+---------------------+
+| Index | Name          |         Type        |
++-------+---------------+---------------------+
+|   0   | base_velocity | SpinVelocityCommand |
++-------+---------------+---------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 23) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          23 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (86,)) |
++--------+------------------------+-------------------------+
+| Index  | Name                   |          Shape          |
++--------+------------------------+-------------------------+
+|   0    | base_ang_vel           |      (3,)  ← 1×(3,)     |
+|   1    | projected_gravity      |      (3,)  ← 1×(3,)     |
+|   2    | velocity_commands      |      (3,)  ← 1×(3,)     |
+|   3    | gait_phase             |      (2,)  ← 1×(2,)     |
+|   4    | joint_pos              |     (23,)  ← 1×(23,)    |
+|   5    | joint_vel              |     (23,)  ← 1×(23,)    |
+|   6    | actions                |     (23,)  ← 1×(23,)    |
+|   7    | specialist_extra       |      (6,)  ← 1×(6,)     |
++--------+------------------------+-------------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (101,)) |
++--------+---------------------------+------------------------+
+| Index  | Name                      |         Shape          |
++--------+---------------------------+------------------------+
+|   0    | base_ang_vel              |     (3,)  ← 1×(3,)     |
+|   1    | projected_gravity         |     (3,)  ← 1×(3,)     |
+|   2    | velocity_commands         |     (3,)  ← 1×(3,)     |
+|   3    | gait_phase                |     (2,)  ← 1×(2,)     |
+|   4    | joint_pos                 |    (23,)  ← 1×(23,)    |
+|   5    | joint_vel                 |    (23,)  ← 1×(23,)    |
+|   6    | actions                   |    (23,)  ← 1×(23,)    |
+|   7    | base_lin_vel              |     (3,)  ← 1×(3,)     |
+|   8    | foot_height               |     (2,)  ← 1×(2,)     |
+|   9    | foot_air_time             |     (2,)  ← 1×(2,)     |
+|   10   | foot_contact              |     (2,)  ← 1×(2,)     |
+|   11   | foot_contact_forces       |     (6,)  ← 1×(6,)     |
+|   12   | specialist_extra          |     (6,)  ← 1×(6,)     |
++--------+---------------------------+------------------------+
+
+[INFO] <TerminationManager> contains 1 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | fell_over |  False   |
++-------+-----------+----------+
+
+[INFO] <RewardManager> contains 24 active terms.
++--------------------------------------------------+
+|               Active Reward Terms                |
++-------+--------------------------------+---------+
+| Index | Name                           |  Weight |
++-------+--------------------------------+---------+
+|   0   | track_linear_velocity          |     1.2 |
+|   1   | track_angular_velocity         |     1.5 |
+|   2   | upright                        |     1.0 |
+|   3   | dof_pos_limits                 |    -5.0 |
+|   4   | action_rate_l2                 |    -0.1 |
+|   5   | foot_clearance                 |    -2.0 |
+|   6   | foot_slip                      |    -0.1 |
+|   7   | feet_lateral_separation        |    -1.0 |
+|   8   | soft_landing                   | -0.0005 |
+|   9   | termination_penalty            |   -50.0 |
+|   10  | gait_contact_swing_tracking    |     0.5 |
+|   11  | base_height                    |   -10.0 |
+|   12  | lin_vel_z_l2                   |    -0.5 |
+|   13  | ang_vel_xy_l2                  |    -0.1 |
+|   14  | flat_orientation_l2            |    -5.0 |
+|   15  | dof_acc_l2                     |  -5e-07 |
+|   16  | dof_torques_l2                 |  -3e-06 |
+|   17  | joint_deviation_hip            |    -0.5 |
+|   18  | joint_deviation_arms           |    -0.1 |
+|   19  | joint_deviation_shoulder_pitch |   -0.25 |
+|   20  | joint_deviation_elbow          |    -0.1 |
+|   21  | joint_deviation_arm_lateral    |    -0.5 |
+|   22  | joint_deviation_torso          |    -1.0 |
+|   23  | self_collisions                |    -1.0 |
++-------+--------------------------------+---------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 1 active terms.
++-------------------------+
+|   Active Metrics Terms  |
++-------+-----------------+
+| Index | Name            |
++-------+-----------------+
+|   0   | mean_action_acc |
++-------+-----------------+
+
+Module mujoco_warp._src.io b0ffa0e load on device 'cuda:0' took 1.56 ms  (cached)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=86, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=23, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=101, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+[DYNAMIC WALK AUDIT PASS] model_13250.pt, max_error=0.00000000
+[COURSE READY] walking audit max error=0; 80+6 observations; unchanged action mapping; dt=0.02; 35cm
+[LOW READY] strict 86D actor model_2000.pt, speed=2.0, centers=[2.5, 4.44444465637207, 6.388888835906982], blend=0.5s
+/home/min/kw_rl_termprj_2026/.venv/lib/python3.11/site-packages/mjlab/scene/scene.py:68: UserWarning: Entity 'robot' has 2 keyframes; only the first one will be used.
+  self._add_entities()
+Module _primitive_narrowphase__locals__primitive_narrowphase_c5b235a0 c5b235a load on device 'cuda:0' took 0.85 ms  (cached)
+Module _actuator_velocity__locals__actuator_velocity_54391827 7ce5a05 load on device 'cuda:0' took 0.32 ms  (cached)
+Module _tile_cholesky_factorize_solve__locals__cholesky_factorize_solve_7c4626c2 68c124c load on device 'cuda:0' took 24.85 ms  (cached)
+Module solve_init_jaref__locals__kernel_fc4a333b fc4a333 load on device 'cuda:0' took 0.31 ms  (cached)
+Module mul_m_dense__locals___mul_m_dense_5b182806 5b18280 load on device 'cuda:0' took 0.29 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_026115d4 026115d load on device 'cuda:0' took 0.30 ms  (cached)
+Module update_gradient_JTDAJ_dense_tiled__locals__kernel_c2bc04b4 699a31c load on device 'cuda:0' took 20.05 ms  (cached)
+Module update_gradient_cholesky__locals__kernel_ac06d661 8d9cf28 load on device 'cuda:0' took 25.88 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_ad9858da ad9858d load on device 'cuda:0' took 0.32 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_b235c0c8 b235c0c load on device 'cuda:0' took 0.30 ms  (cached)
+Module _contact_sort__locals__contact_sort_768e3236 baac1d7 load on device 'cuda:0' took 0.37 ms  (cached)
+Module _qderiv_actuator_passive_actuation_dense__locals__kernel_15c2d38f f1ac15c load on device 'cuda:0' took 20.95 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 1      |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 1 active terms.
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++--------+------------------------------+
+| Index  | Name                         |
++--------+------------------------------+
+|   0    | physics_material             |
+|   1    | joint_home_offset_noise      |
+|   2    | torso_com_offset_noise       |
++--------+------------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | body_ipos           |
+|   2   | body_subtreemass    |
+|   3   | dof_invweight0      |
+|   4   | body_invweight0     |
+|   5   | tendon_length0      |
+|   6   | tendon_invweight0   |
++-------+---------------------+
+
+[INFO] <CommandManager> contains 1 active terms.
++-----------------------------------------------------------+
+|                    Active Command Terms                   |
++-------+----------------------+----------------------------+
+| Index | Name                 |            Type            |
++-------+----------------------+----------------------------+
+|   0   | reference_trajectory | ReferenceTrajectoryCommand |
++-------+----------------------+----------------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 23) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          23 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (124,)) |
++----------+------------------------------------+------------+
+|  Index   | Name                               |   Shape    |
++----------+------------------------------------+------------+
+|    0     | motion_command                     |   (46,)    |
+|    1     | motion_anchor_ori_b                |    (6,)    |
+|    2     | base_ang_vel                       |    (3,)    |
+|    3     | joint_pos_rel                      |   (23,)    |
+|    4     | joint_vel_rel                      |   (23,)    |
+|    5     | last_action                        |   (23,)    |
++----------+------------------------------------+------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (256,)) |
++-------+--------------------------------------------+--------+
+| Index | Name                                       | Shape  |
++-------+--------------------------------------------+--------+
+|   0   | motion_command                             | (46,)  |
+|   1   | reference_anchor_position_b                |  (3,)  |
+|   2   | motion_anchor_ori_b                        |  (6,)  |
+|   3   | measured_body_positions_in_anchor_frame    | (42,)  |
+|   4   | measured_body_orientations_in_anchor_frame | (84,)  |
+|   5   | base_lin_vel                               |  (3,)  |
+|   6   | base_ang_vel                               |  (3,)  |
+|   7   | joint_pos                                  | (23,)  |
+|   8   | joint_vel                                  | (23,)  |
+|   9   | actions                                    | (23,)  |
++-------+--------------------------------------------+--------+
+
+[INFO] <TerminationManager> contains 6 active terms.
++---------------------------------------------+
+|           Active Termination Terms          |
++-------+--------------------------+----------+
+| Index | Name                     | Time Out |
++-------+--------------------------+----------+
+|   0   | time_out                 |   True   |
+|   1   | reference_anchor_height  |  False   |
+|   2   | reference_anchor_gravity |  False   |
+|   3   | reference_body_height    |  False   |
+|   4   | joint_velocity_limit     |  False   |
+|   5   | mujoco_nan               |  False   |
++-------+--------------------------+----------+
+
+[INFO] <RewardManager> contains 11 active terms.
++----------------------------------------------------+
+|                Active Reward Terms                 |
++-------+---------------------------------+----------+
+| Index | Name                            |   Weight |
++-------+---------------------------------+----------+
+|   0   | reference_anchor_position       |      0.5 |
+|   1   | reference_anchor_orientation    |      0.5 |
+|   2   | reference_body_position         |      1.0 |
+|   3   | reference_body_orientation      |      1.0 |
+|   4   | reference_body_linear_velocity  |      1.0 |
+|   5   | reference_body_angular_velocity |      1.0 |
+|   6   | joint_acc                       | -2.5e-07 |
+|   7   | joint_torque                    |   -1e-05 |
+|   8   | action_rate_l2                  |     -0.1 |
+|   9   | joint_limit                     |    -10.0 |
+|   10  | undesired_contacts              |     -0.1 |
++-------+---------------------------------+----------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <NullMetricsManager> (inactive)
+Module _tile_cholesky_factorize__locals__cholesky_factorize_bf05e500 cd6c50d load on device 'cuda:0' took 17.01 ms  (cached)
+Module _tile_cholesky_solve__locals__cholesky_solve_5218a47e 24ad2a4 load on device 'cuda:0' took 17.56 ms  (cached)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=124, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=23, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=256, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+
+===== HYBRID V10 =====
+Walking: /home/min/kw_rl_termprj_2026/third_party/cyclo_mjlab_locomotion/logs/rsl_rl/k1_velocity_stairs/2026-12-04_01-35-06_stairs_resume_1024/model_9998.pt
+Jump: /home/min/kw_rl_termprj_2026/third_party/cyclo_mjlab/logs/rsl_rl/k1_motion_prior_hurdle_v10_original/2026-12-16_17-20-43/model_4000.pt
+Frames: 231
+Duration: 4.62
+Jump distance: 4.285203456878662
+Trigger Y: 2.285203456878662
+Hurdle Y: -2.0
+=======================
+
+[V10 READY] switch_y=1.223; action mapping PASS
+[V11 READY] WALK -> RUN blend=0.40s
+[course] L=9.33 m  low hurdle=0.143 m  high hurdle=0.35 m  step=0.11 m
+[course] driver=auto  policy=__main__:make_policy  envs=1  fall=dnf  csv=/home/min/kw_rl_termprj_2026/mission/logs/eval20_v11_n5_2000_20261217_124504/run_14.csv
+[GEOMETRY PASS] official high hurdle mapped to training center x=.95
+[LOW GEOMETRY PASS] 3 official hurdles mapped to training coordinates
+[lap] START (crossed x = 1.0 m)
+[lap] CP1 rough terrain    16.94s
+[course] sim     30s  done 0/1  wall    20s
+[lap] CP2 stairs           34.08s
+[course] sim     60s  done 0/1  wall    40s
+[lap] GOAL!  t=  68.02s
+[lap] CP3 goal             68.02s
+[LOW SWITCH env=0] WALK -> RUN distance=1.982 vx=0.733 NO_RESET
+[WALK RUN BLEND] t=0.000s walk=1.000 run=0.000
+[WALK RUN BLEND] t=0.020s walk=0.993 run=0.007
+[WALK RUN BLEND] t=0.040s walk=0.972 run=0.028
+[WALK RUN BLEND] t=0.060s walk=0.939 run=0.061
+[WALK RUN BLEND] t=0.080s walk=0.896 run=0.104
+[WALK RUN BLEND] t=0.100s walk=0.844 run=0.156
+[WALK RUN BLEND] t=0.120s walk=0.784 run=0.216
+[WALK RUN BLEND] t=0.140s walk=0.718 run=0.282
+[WALK RUN BLEND] t=0.160s walk=0.648 run=0.352
+[WALK RUN BLEND] t=0.180s walk=0.575 run=0.425
+[WALK RUN BLEND] t=0.200s walk=0.500 run=0.500
+[WALK RUN BLEND] t=0.220s walk=0.425 run=0.575
+[WALK RUN BLEND] t=0.240s walk=0.352 run=0.648
+[WALK RUN BLEND] t=0.260s walk=0.282 run=0.718
+[WALK RUN BLEND] t=0.280s walk=0.216 run=0.784
+[WALK RUN BLEND] t=0.300s walk=0.156 run=0.844
+[WALK RUN BLEND] t=0.320s walk=0.104 run=0.896
+[WALK RUN BLEND] t=0.340s walk=0.061 run=0.939
+[WALK RUN BLEND] t=0.360s walk=0.028 run=0.972
+[WALK RUN BLEND] t=0.380s walk=0.007 run=0.993
+[LOW PASS env=0] 1/3 vx=2.123 elapsed=1.56s
+[LOW PASS env=0] 2/3 vx=2.171 elapsed=2.40s
+[LOW PASS env=0] 3/3 vx=1.882 elapsed=3.36s
+[LOW HANDOFF env=0] RUN -> WALK blend=0.50s NO_RESET
+[lap] CP4 low hurdles      77.38s
+[V10 DIRECT START] frame=60 y=1.199 speed=2.330 NO_RESET
+[V10 JUMP] frame=60 y=1.199 z=0.752 speed=2.330 hit=0
+[V10 BLEND] frame=60 alpha=0.000 y=1.199 z=0.752
+[V10 BLEND] frame=61 alpha=0.028 y=1.152 z=0.742
+[V10 BLEND] frame=62 alpha=0.104 y=1.104 z=0.736
+[V10 BLEND] frame=63 alpha=0.216 y=1.058 z=0.736
+[V10 BLEND] frame=64 alpha=0.352 y=1.015 z=0.737
+[V10 BLEND] frame=65 alpha=0.500 y=0.974 z=0.738
+[V10 BLEND] frame=66 alpha=0.648 y=0.934 z=0.738
+[V10 BLEND] frame=67 alpha=0.784 y=0.894 z=0.740
+[V10 BLEND] frame=68 alpha=0.896 y=0.853 z=0.741
+[V10 BLEND] frame=69 alpha=0.972 y=0.811 z=0.747
+[V10 JUMP] frame=70 y=0.770 z=0.755 speed=2.068 hit=0
+[V10 BLEND] frame=70 alpha=1.000 y=0.770 z=0.755
+[V10 JUMP] frame=80 y=0.363 z=0.756 speed=1.958 hit=0
+[V10 JUMP] frame=90 y=-0.064 z=0.723 speed=2.419 hit=0
+[V10 JUMP] frame=100 y=-0.499 z=0.756 speed=2.352 hit=0
+[V10 JUMP] frame=110 y=-0.961 z=0.701 speed=2.467 hit=0
+[lap] LAP FINISHED    78.82s  (1.31 min)
+[V10 JUMP] frame=120 y=-1.388 z=0.714 speed=1.584 hit=0
+[V10 JUMP] frame=130 y=-1.811 z=1.021 speed=1.971 hit=0
+[V10 JUMP] frame=140 y=-2.196 z=1.120 speed=2.251 hit=0
+[V10 JUMP] frame=150 y=-2.654 z=0.794 speed=1.911 hit=0
+[V10 JUMP] frame=160 y=-3.074 z=0.650 speed=1.411 hit=0
+[V10 JUMP] frame=170 y=-3.272 z=0.641 speed=0.788 hit=0
+[V10 JUMP] frame=180 y=-3.410 z=0.705 speed=0.752 hit=0
+[V10 JUMP] frame=190 y=-3.496 z=0.758 speed=0.230 hit=0
+[lap] BONUS finish     80.42s
+
+=== course summary ===
+runs: 1   lap completed: 1/1   goal scored: 1/1   bonus: 1/1
+lap time [s]: mean 78.8  std 0.0  min 78.8  max 78.8   (1.31 min)
+mean splits [s]: 1_rough 16.9  2_stairs 17.1  3_goal 33.9  4_hurdles 9.4  5_to_finish 1.4
+wall hits: mean 0.0 (max 0)   respawns: mean 0.0 (max 0)

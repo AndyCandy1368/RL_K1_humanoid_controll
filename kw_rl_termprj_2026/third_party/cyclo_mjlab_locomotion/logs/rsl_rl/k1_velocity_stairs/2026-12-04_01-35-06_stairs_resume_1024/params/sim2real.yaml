@@ -1,0 +1,199 @@
+policy_joints:
+- left_hip_pitch_joint
+- left_hip_roll_joint
+- left_hip_yaw_joint
+- left_knee_joint
+- left_ankle_pitch_joint
+- left_ankle_roll_joint
+- right_hip_pitch_joint
+- right_hip_roll_joint
+- right_hip_yaw_joint
+- right_knee_joint
+- right_ankle_pitch_joint
+- right_ankle_roll_joint
+- waist_yaw_joint
+- left_shoulder_pitch_joint
+- left_shoulder_roll_joint
+- left_shoulder_yaw_joint
+- left_elbow_joint
+- left_wrist_roll_joint
+- right_shoulder_pitch_joint
+- right_shoulder_roll_joint
+- right_shoulder_yaw_joint
+- right_elbow_joint
+- right_wrist_roll_joint
+step_dt: 0.02
+joint_properties:
+  left_hip_pitch_joint:
+    default_position: -0.3
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_hip_roll_joint:
+    default_position: 0.0
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_hip_yaw_joint:
+    default_position: 0.0
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_knee_joint:
+    default_position: 0.63
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_ankle_pitch_joint:
+    default_position: -0.33
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_ankle_roll_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_hip_pitch_joint:
+    default_position: -0.3
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  right_hip_roll_joint:
+    default_position: 0.0
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  right_hip_yaw_joint:
+    default_position: 0.0
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  right_knee_joint:
+    default_position: 0.63
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  right_ankle_pitch_joint:
+    default_position: -0.33
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  right_ankle_roll_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  waist_yaw_joint:
+    default_position: 0.0
+    stiffness: 76.45161
+    damping: 4.867061
+    position_limit: null
+  left_shoulder_pitch_joint:
+    default_position: 0.2
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  left_shoulder_roll_joint:
+    default_position: 0.2
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  left_shoulder_yaw_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  left_elbow_joint:
+    default_position: 0.95
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  left_wrist_roll_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_shoulder_pitch_joint:
+    default_position: 0.2
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_shoulder_roll_joint:
+    default_position: -0.2
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_shoulder_yaw_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_elbow_joint:
+    default_position: 0.95
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+  right_wrist_roll_joint:
+    default_position: 0.0
+    stiffness: 22.30104
+    damping: 1.419728
+    position_limit: null
+commands:
+  base_velocity:
+    ranges:
+      lin_vel_x: [0.0, 1.5]
+      lin_vel_y: [-0.5, 0.5]
+      ang_vel_z: [-1.0, 1.0]
+      heading: [-3.141593, 3.141593]
+actions:
+  joint_pos:
+    clip: null
+    scale: [0.3167494, 0.3167494, 0.3167494, 0.3167494, 0.3167494, 0.5299864, 0.3167494,
+      0.3167494, 0.3167494, 0.3167494, 0.3167494, 0.5299864, 0.3167494, 0.5299864,
+      0.5299864, 0.5299864, 0.5299864, 0.5299864, 0.5299864, 0.5299864, 0.5299864,
+      0.5299864, 0.5299864]
+    offset: [-0.3, 0.0, 0.0, 0.63, -0.33, 0.0, -0.3, 0.0, 0.0, 0.63, -0.33, 0.0, 0.0,
+      0.2, 0.2, 0.0, 0.95, 0.0, 0.2, -0.2, 0.0, 0.95, 0.0]
+observations:
+  base_ang_vel:
+    params:
+      sensor_name: robot/imu_ang_vel
+    clip: null
+    scale: [1.0, 1.0, 1.0]
+    history_length: 1
+  projected_gravity:
+    params: {}
+    clip: null
+    scale: [1.0, 1.0, 1.0]
+    history_length: 1
+  velocity_commands:
+    params:
+      command_name: base_velocity
+    clip: null
+    scale: [1.0, 1.0, 1.0]
+    history_length: 1
+  gait_phase:
+    params:
+      period: 0.6
+    clip: null
+    scale: [1.0, 1.0]
+    history_length: 1
+  joint_pos:
+    params: {}
+    clip: null
+    scale: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    history_length: 1
+  joint_vel:
+    params: {}
+    clip: null
+    scale: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    history_length: 1
+  actions:
+    params: {}
+    clip: null
+    scale: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    history_length: 1

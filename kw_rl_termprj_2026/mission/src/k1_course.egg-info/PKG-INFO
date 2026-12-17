@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: k1_course
+Version: 0.1.0
+Summary: Mission-race evaluation course for the ROBOTIS AI Sapiens K1 (cyclo_mjlab)
+Requires-Python: >=3.11
+Requires-Dist: mjlab==1.2.0
+Requires-Dist: onnxruntime

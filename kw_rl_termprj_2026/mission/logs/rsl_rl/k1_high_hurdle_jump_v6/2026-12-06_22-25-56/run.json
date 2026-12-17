@@ -1,0 +1,9 @@
+{
+  "checkpoint": "/home/min/kw_rl_termprj_2026/third_party/cyclo_mjlab_locomotion/logs/rsl_rl/k1_velocity_stairs/2026-12-04_01-35-06_stairs_resume_1024/model_9998.pt",
+  "rsi": "/home/min/kw_rl_termprj_2026/mission/logs/high_hurdle_recovery_v6/rsi_both_touch.pt",
+  "num_envs": 1024,
+  "iterations": 1500,
+  "seed": 7,
+  "lr": 0.0001,
+  "out": "logs/rsl_rl/k1_high_hurdle_jump_v6"
+}

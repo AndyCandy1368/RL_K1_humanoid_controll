@@ -1,0 +1,2 @@
+timestamp,run,mode,policy,L,low_hurdle_h,high_hurdle_h,status,lap_time_s,split_1_rough_s,split_2_stairs_s,split_3_goal_s,split_4_hurdles_s,split_5_to_finish_s,goal_scored,bonus,bonus_time_s,wall_hits,respawns,fail_reason,fail_x,fail_y
+2026-12-17T13:27:07,1,auto,__main__:make_policy,9.333,0.143,0.35,dnf,,15.90,17.18,,,,0,0,,6,0,"missed 3_goal,4_hurdles",0.11,-1.01

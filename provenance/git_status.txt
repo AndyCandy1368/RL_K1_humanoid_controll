@@ -1,0 +1,42 @@
+ M mission/docs/course_persp.png
+ M mission/docs/course_top.png
+ M mission/docs/section_1_rough.png
+ M mission/docs/section_2_stairs.png
+ M mission/docs/section_3_goal.png
+ M mission/docs/section_4_hurdles.png
+ M mission/docs/section_5_bonus.png
+?? backup/
+?? mission/k1_flat_running_v1/
+?? mission/k1_flat_running_v2/
+?? mission/k1_high_hurdle_jump/
+?? mission/k1_high_hurdle_jump_v2/
+?? mission/k1_high_hurdle_jump_v3/
+?? mission/k1_high_hurdle_jump_v4/
+?? mission/k1_high_hurdle_jump_v5/
+?? mission/k1_high_hurdle_jump_v6/
+?? mission/k1_high_hurdle_vault/
+?? mission/k1_high_hurdle_vault_ppo/
+?? mission/k1_high_hurdle_vault_v2/
+?? mission/k1_low_hurdle_ppo/
+?? mission/k1_low_hurdle_ppo_recovery/
+?? mission/k1_low_hurdle_ppo_v2/
+?? mission/k1_low_hurdle_ppo_v3/
+?? mission/k1_motion_prior_frontflip_v8/
+?? mission/k1_motion_prior_hurdle_v10/
+?? mission/k1_motion_prior_hurdle_v9/
+?? mission/k1_motion_prior_jump_v1/
+?? mission/k1_motion_prior_jump_v5/
+?? mission/k1_motion_prior_jump_v6/
+?? mission/k1_motion_prior_v4_candidates/
+?? mission/k1_running_hurdle_n5_natural/
+?? mission/k1_running_hurdle_v1/
+?? mission/k1_running_hurdle_v2/
+?? mission/k1_running_hurdle_v2_final/
+?? mission/k1_running_hurdle_v2_resume_original/
+?? mission/k1_running_hurdle_v2_test_b/
+?? mission/k1_running_hurdle_v2_test_c/
+?? mission/k1_running_hurdle_v2_test_d/
+?? mission/k1_running_hurdle_v3/
+?? mission/k1_running_hurdle_v4_natural/
+?? mission/k1_triple_bound_v1/
+?? mission/k1_triple_bound_v2/

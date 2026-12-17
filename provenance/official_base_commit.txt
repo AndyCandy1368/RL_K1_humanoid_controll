@@ -1,0 +1,2 @@
+6ebcef6b1016a73b18d10a312cba8c515a702a4d
+https://github.com/lab-dream/kw_rl_termprj_2026.git

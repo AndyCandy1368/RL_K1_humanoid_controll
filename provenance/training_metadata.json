@@ -1,0 +1,84 @@
+{
+  "mission/logs/rsl_rl/k1_high_hurdle_jump_v4/2026-12-06_21-19-17": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_high_hurdle_jump_v3/2026-12-06_20-45-51/model_1499.pt",
+    "num_envs": 1024,
+    "iterations": 1500,
+    "height": 0.35,
+    "seed": 7,
+    "lr": 0.0001,
+    "out": "logs/rsl_rl/k1_high_hurdle_jump_v4"
+  },
+  "mission/logs/rsl_rl/k1_high_hurdle_jump_v6/2026-12-06_22-25-56": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/third_party/cyclo_mjlab_locomotion/logs/rsl_rl/k1_velocity_stairs/2026-12-04_01-35-06_stairs_resume_1024/model_9998.pt",
+    "rsi": "/home/min/kw_rl_termprj_2026/mission/logs/high_hurdle_recovery_v6/rsi_both_touch.pt",
+    "num_envs": 1024,
+    "iterations": 1500,
+    "seed": 7,
+    "lr": 0.0001,
+    "out": "logs/rsl_rl/k1_high_hurdle_jump_v6"
+  },
+  "mission/logs/rsl_rl/k1_running_hurdle_n5_natural/2026-12-16_20-40-16": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_v2/2026-12-14_18-05-38/model_2999.pt",
+    "num_envs": 1024,
+    "iterations": 3000,
+    "seed": 7,
+    "lr": 1e-05,
+    "speed": 2.0,
+    "height": 0.143,
+    "out": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_n5_natural",
+    "weights": {
+      "pass_event": 8.0,
+      "clean_event": 3.0,
+      "clearance": 1.5,
+      "collision": -8.0
+    }
+  },
+  "mission/logs/rsl_rl/k1_running_hurdle_n5_natural_extended/2026-12-17_11-32-46": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_n5_natural/2026-12-16_20-40-16/model_800.pt",
+    "num_envs": 1024,
+    "iterations": 4200,
+    "seed": 7,
+    "lr": 1e-05,
+    "speed": 2.0,
+    "height": 0.143,
+    "out": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_n5_natural_extended",
+    "weights": {
+      "pass_event": 8.0,
+      "clean_event": 3.0,
+      "clearance": 1.5,
+      "collision": -8.0
+    }
+  },
+  "mission/logs/rsl_rl/k1_running_hurdle_v1/2026-12-07_02-07-17": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_flat_running_v2/2026-12-07_01-53-17/model_650.pt",
+    "num_envs": 1024,
+    "iterations": 1500,
+    "seed": 7,
+    "lr": 0.0001,
+    "speed": 2.0,
+    "height": null,
+    "out": "logs/rsl_rl/k1_running_hurdle_v1",
+    "weights": {
+      "pass_event": 8.0,
+      "clean_event": 3.0,
+      "clearance": 1.5,
+      "collision": -8.0
+    }
+  },
+  "mission/logs/rsl_rl/k1_running_hurdle_v2/2026-12-14_18-05-38": {
+    "checkpoint": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_v1/2026-12-07_02-07-17/model_900.pt",
+    "num_envs": 1024,
+    "iterations": 3000,
+    "seed": 7,
+    "lr": 0.0001,
+    "speed": 2.0,
+    "height": 0.143,
+    "out": "/home/min/kw_rl_termprj_2026/mission/logs/rsl_rl/k1_running_hurdle_v2",
+    "weights": {
+      "pass_event": 8.0,
+      "clean_event": 3.0,
+      "clearance": 1.5,
+      "collision": -8.0
+    }
+  }
+}
