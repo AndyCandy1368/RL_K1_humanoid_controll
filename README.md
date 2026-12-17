@@ -4,7 +4,7 @@ PPO · Kimodo Motion Prior · Smoothstep Action Blending
 
 ## Full Course Demonstration
 
-[![Full Course Demo](assets/demo_preview.jpg)](assets/full_course_demo.mp4)
+[![Full Course Demo](assets/full_course_demo.gif)](assets/full_course_demo.mp4)
 
 [Watch Full Course Video](assets/full_course_demo.mp4)
 
